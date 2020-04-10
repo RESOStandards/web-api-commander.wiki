@@ -1,3 +1,7 @@
+# Contents
+
+## Web API Testing
+
 [Getting Started](https://github.com/RESOStandards/web-api-commander/wiki/Walkthrough:-Automated-Web-API-Certification-Using-the-RESO-Commander#getting-started)
 
 [Configuring the RESOScript File](https://github.com/RESOStandards/web-api-commander/wiki/Walkthrough:-Automated-Web-API-Certification-Using-the-RESO-Commander#configuring-the-resoscript-file)
