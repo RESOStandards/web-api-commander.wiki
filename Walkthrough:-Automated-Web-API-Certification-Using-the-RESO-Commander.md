@@ -53,15 +53,6 @@ In the [parameters section](https://github.com/RESOStandards/web-api-commander/b
 | GeoSpatialLatitudeField| Latitude                             | Decimal type field name     | | GeoSpatialLongitudeField| Longitude                           | Decimal Longitude field     | 
 | GeoSpatialField| Coordinates                                  | Coordinates type if relevant| | GeoSpatialValue| 23.23432 12.23434                            | Longitude Latitude          | 
 
-### Requests
-
-[Requests are predefined queries](https://github.com/RESOStandards/web-api-commander/blob/26e2a3d915561d81283abfbffa367b083e3da355/generic.resoscript#L259-L616) that run for the purposes of testing. You will see the requests with the client settings and parameter substitutions made during automated testing. This will be discussed in a later section. 
-
-Requests are fixed and don't change format, only parameters change. The `RequestId` field is the RESO test requirement ID. We are working to make these more user-friendly.
-
-
-
-## Testing Your RESOScript Configuration
 ## Automated Acceptance Testing
 
 ### Metadata Validation
@@ -95,6 +86,13 @@ Requests are fixed and don't change format, only parameters change. The `Request
     And the response has results
     And the results match the expected DataSystem JSON schema
 ```
+
+### Requests
+
+[Requests are predefined queries](https://github.com/RESOStandards/web-api-commander/blob/26e2a3d915561d81283abfbffa367b083e3da355/generic.resoscript#L259-L616) that run for the purposes of testing. You will see the requests with the client settings and parameter substitutions made during automated testing. This will be discussed in a later section. 
+
+Requests are fixed and don't change format, only parameters change. The `RequestId` field is the RESO test requirement ID. We are working to make these more user-friendly.
+
 ### Response Validation
 ##### Scenario: [REQ-WA103-QR1 - Search Parameters: Select KeyOrKeyNumeric Field](https://github.com/RESOStandards/web-api-commander/blob/e80d1fc17230ac65c297a36a1143d5e24c98c9c1/src/main/java/org/reso/certification/features/web-api/web-api-server-1.0.2.feature#L43-L51)
 ```gherkin
@@ -122,10 +120,7 @@ Requests are fixed and don't change format, only parameters change. The `Request
     And data are present for fields contained within the given select list
 ```
 # Self-Assessment and Certification
-# Automated Regression Testing and CI/CD Pipelines
-## Automated Regression Testing
-## Continuous Integration and Deployment (CI/CD)
-## Tools That Provide a GUI for Automated Testing
-### Intellij
-### Eclipse
-### Other Tools
+# Tools That Provide a GUI for Automated Testing
+## Intellij
+## Eclipse
+## Other Tools
