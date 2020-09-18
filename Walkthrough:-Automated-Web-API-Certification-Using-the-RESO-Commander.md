@@ -151,11 +151,11 @@ URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$fi
   
 
 ### [filter-decimal-lt](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.8udypkz8omk6)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice lt 0.00
+URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice lt 1234567.89
   
 
 ### [filter-decimal-le](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.kstzmdcs83da)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice le 0.00
+URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice le 1234567.89
   
 
 ### [filter-date-eq](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.cnosb7c5smzu)
