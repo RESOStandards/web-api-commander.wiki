@@ -60,186 +60,187 @@ The following sample requests are used during Web API Core 1.0.2 Certification. 
 Sample responses coming soon.
 
 ### [metadata-validation](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.jo7d70kfyoed)
-URL: https://api.reso.org/OData/$metadata
+GET https://api.reso.org/OData/$metadata
   
 
 ### [service-document](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.iqxcll3pmjzf)
-URL: https://api.reso.org/OData/
+GET https://api.reso.org/OData/
   
 
 ### [fetch-by-id](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.l07suj5yhbu8)
-URL: https://api.reso.org/OData/Property('12345')?$select=ListingKey
+GET https://api.reso.org/OData/Property('12345')?$select=ListingKey
   
 
 ### [select](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.sm4qb1duzzdk)
-URL: https://api.reso.org/OData/Property?$select=ListingKey,BedroomsTotal
+GET https://api.reso.org/OData/Property?$select=ListingKey,BedroomsTotal
   
 
 ### [top](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.dg94p873gku8)
-URL: https://api.reso.org/OData/Property?$top=5
+GET https://api.reso.org/OData/Property?$top=5
   
 
 ### [skip](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.yazzz3z603vj)
-URL: https://api.reso.org/OData/Property?
+GET https://api.reso.org/OData/Property?
   
 
 ### [orderby-timestamp-asc](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.yazzz3z603vj)
-URL: https://api.reso.org/OData/Property?$top=20&$select=ListingKey,BedroomsTotal,ModificationTimestamp&$orderby=ModificationTimestamp asc
+GET https://api.reso.org/OData/Property?$top=20&$select=ListingKey,BedroomsTotal,ModificationTimestamp&$orderby=ModificationTimestamp asc
   
 
 ### [orderby-timestamp-desc](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.vgwze1sidbix)
-URL: https://api.reso.org/OData/Property?$top=20&$select=ListingKey,BedroomsTotal,ModificationTimestamp&$orderby=ModificationTimestamp desc
+GET https://api.reso.org/OData/Property?$top=20&$select=ListingKey,BedroomsTotal,ModificationTimestamp&$orderby=ModificationTimestamp desc
   
 
 ### [orderby-timestamp-asc-filter-int-gt](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.22gogwhvifij)
-URL: https://api.reso.org/OData/Property?$top=20&$select=ListingKey,BedroomsTotal,ModificationTimestamp&$orderby=ModificationTimestamp asc&$filter=BedroomsTotal gt 3
+GET https://api.reso.org/OData/Property?$top=20&$select=ListingKey,BedroomsTotal,ModificationTimestamp&$orderby=ModificationTimestamp asc&$filter=BedroomsTotal gt 3
   
 
 ### [orderby-timestamp-desc-filter-int-gt](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.gw2zp2j0ag55)
-URL: https://api.reso.org/OData/Property?$top=20&$select=ListingKey,BedroomsTotal,ModificationTimestamp&$orderby=ModificationTimestamp desc&$filter=BedroomsTotal gt 3
+GET https://api.reso.org/OData/Property?$top=20&$select=ListingKey,BedroomsTotal,ModificationTimestamp&$orderby=ModificationTimestamp desc&$filter=BedroomsTotal gt 3
   
 
 ### [filter-int-and](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.nuamqi6q65au)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal gt 3 and BedroomsTotal lt 10
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal gt 3 and BedroomsTotal lt 10
   
 
 ### [filter-int-or](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.vxfyykvyp7xz)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal lt 10 or BedroomsTotal gt 3
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal lt 10 or BedroomsTotal gt 3
   
 
 ### [filter-int-not](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.1w6dhoifo1ez)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=not (BedroomsTotal le -1)
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=not (BedroomsTotal le -1)
   
 
 ### [filter-int-eq](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.fk2iwo7syrgp)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal eq 3
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal eq 3
   
 
 ### [filter-int-ne](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.u20hu9rwt65n)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal ne 3
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal ne 3
   
 
 ### [filter-int-gt](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.1ru9cseylfql)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal gt 3
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal gt 3
   
 
 ### [filter-int-ge](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.mbdvk6jbrabm)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal ge 3
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal ge 3
   
 
 ### [filter-int-lt](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.10q3n1i8qlhs)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal lt 3
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal lt 3
   
 
 ### [filter-int-le](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.pq0yrgu7z4bo)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal le 3
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,BedroomsTotal&$filter=BedroomsTotal le 3
   
 
 ### [filter-decimal-eq](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.x93wb26ke2w7)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice eq 0.00
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice eq 0.00
   
 
 ### [filter-decimal-ne](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.fzsho2iff947)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice ne 0.00
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice ne 0.00
   
 
 ### [filter-decimal-gt](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.1xs4l73x7gyx)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice gt 0.00
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice gt 0.00
   
 
 ### [filter-decimal-ge](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.rwfh21srbyua)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice ge 0.00
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice ge 0.00
   
 
 ### [filter-decimal-lt](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.8udypkz8omk6)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice lt 1234567.89
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice lt 1234567.89
   
 
 ### [filter-decimal-le](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.kstzmdcs83da)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice le 1234567.89
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListPrice&$filter=ListPrice le 1234567.89
   
 
 ### [filter-date-eq](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.cnosb7c5smzu)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp eq 2019-12-31
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListingContractDate&$filter=ListingContractDate eq 2019-12-31
   
 
 ### [filter-date-ne](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.a49eh1drg01y)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp ne 2019-12-31
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListingContractDate&$filter=ListingContractDate ne 2019-12-31
   
 
 ### [filter-date-gt](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.4lr0sryuq6wy)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp gt 2019-12-31
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListingContractDate&$filter=ListingContractDate gt 2019-12-31
   
 
 ### [filter-date-ge](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.vl7cagixzxyg)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp ge 2019-12-31
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListingContractDate&$filter=ListingContractDate ge 2019-12-31
   
 
 ### [filter-date-lt](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.f1x77qv3ro6)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp lt 2019-12-31
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListingContractDate&$filter=ListingContractDate lt 2019-12-31
   
 
 ### [filter-date-le](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.f1x77qv3ro6)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp le 2019-12-31
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ListingContractDate&$filter=ListingContractDate le 2019-12-31
+
   
 ### [filter-datetime-eq](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.rymdqheys2og)
-Resolved URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp eq 2019-12-31T23:55:55-09:00
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp eq 2019-12-31T23:55:55-09:00
 
   
 ### [filter-datetime-ne](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.87jbrsczx9ve)
-Resolved URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp ne 2019-12-31T23:55:55-09:00
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp ne 2019-12-31T23:55:55-09:00
 
 
 ### [filter-datetime-gt](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.444p16foyyo6)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp gt 2019-12-31T23:55:55-09:00
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp gt 2019-12-31T23:55:55-09:00
   
 
 ### [filter-datetime-ge](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.3npz93m9lfgv)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp ge 2019-12-31T23:55:55-09:00
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp ge 2019-12-31T23:55:55-09:00
   
 
 ### [filter-datetime-lt](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.dgprf6vw28t4)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp lt now()
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp lt now()
   
 
 ### [filter-datetime-le](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.h8u88pbduygq)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp le now()
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,ModificationTimestamp&$filter=ModificationTimestamp le now()
   
 
 ### [filter-enum-single-has](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.p5mef4xhibfv)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,PropertyType&$filter=PropertyType has PropertyEnums.PropertyType'Residential'
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,PropertyType&$filter=PropertyType has PropertyEnums.PropertyType'Residential'
  
 
 ### [filter-enum-single-eq](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.8319ryx8k97z)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,PropertyType&$filter=PropertyType eq PropertyEnums.PropertyType'Residential'
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,PropertyType&$filter=PropertyType eq PropertyEnums.PropertyType'Residential'
   
 
 ### [filter-enum-single-ne](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.6ojysrq5in6)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,PropertyType&$filter=PropertyType ne PropertyEnums.PropertyType'Residential'
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,PropertyType&$filter=PropertyType ne PropertyEnums.PropertyType'Residential'
 
 
 ### [filter-enum-multi-has](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.k4h6l3jvlqan)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,Appliances&$filter=Appliances has PropertyEnums.Appliances'Refrigerator'
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,Appliances&$filter=Appliances has PropertyEnums.Appliances'Refrigerator'
 
 
 ### [filter-enum-multi-has-and](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.jmpdg3mx1nab)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,Appliances&$filter=Appliances has PropertyEnums.Appliances'Refrigerator' and Appliances has PropertyEnums.Appliances'Stacked'
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,Appliances&$filter=Appliances has PropertyEnums.Appliances'Refrigerator' and Appliances has PropertyEnums.Appliances'Stacked'
 
   
 ### [filter-coll-enum-any](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.bk35bwoaq93x)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,Appliances&$filter=Appliances/any(enum:enum eq PropertyEnums.Appliances'Refrigerator')
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,Appliances&$filter=Appliances/any(enum:enum eq PropertyEnums.Appliances'Refrigerator')
 
 
 ### [filter-coll-enum-all](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.kwc6nfl4yky9)
-URL: https://api.reso.org/OData/Property?$top=5&$select=ListingKey,Appliances&$filter=Appliances/all(enum:enum eq PropertyEnums.Appliances'Refrigerator')
+GET https://api.reso.org/OData/Property?$top=5&$select=ListingKey,Appliances&$filter=Appliances/all(enum:enum eq PropertyEnums.Appliances'Refrigerator')
 
 
 ### [response-code-400](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.7xbhshm2ixkx)
-URL: https://api.reso.org/OData/Property?$filter=BadField eq 'SoBad'
+GET https://api.reso.org/OData/Property?$filter=BadField eq 'SoBad'
 
 
 ### [response-code-404](https://docs.google.com/document/d/1btCduOpWWzeadeMcSviA8M9dclIz23P-bPUGKwcD0NY/edit#heading=h.fsy9efbzkqbf)
-URL: https://api.reso.org/OData/ResourceNotFound
+GET https://api.reso.org/OData/ResourceNotFound
 
 # Self-Assessment and Certification
 # Tools That Provide a GUI for Automated Testing
