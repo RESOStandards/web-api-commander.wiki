@@ -37,7 +37,7 @@ In the [parameters section](https://github.com/RESOStandards/web-api-commander/b
 | EndpointResource     | Property, Member, Office, Member       | DD 1.7 Resource             |
 | EndpointDataSystem   | https://api.server.com/OData/DataSystem| OAuth2 Auth Type            |
 | KeyField             | ListingKey, ListingKeyNumeric          | Resource Key Field Name     |
-| KeyValue             | 'abc123', 42                           | Key value for testing       |
+| KeyValue             | 'abc123'                               | Key value for testing       |
 | IntegerField         | BedroomsTotal                          | Integer field for testing   |
 | IntegerValueLow      | 0                                      | Integer value for testing   |
 | IntegerValueHigh     | 9                                      | Integer value for testing   |
