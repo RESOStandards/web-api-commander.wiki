@@ -36,9 +36,14 @@ In the [parameters section](https://github.com/RESOStandards/web-api-commander/b
 |:---------------------|:---------------------------------------|:----------------------------|
 | EndpointResource     | Property, Member, Office, Member       | DD 1.7 Resource             |
 | EndpointDataSystem   | https://api.server.com/OData/DataSystem| OAuth2 Auth Type            |
-| KeyOrKeyNumericField | ListingKey, ListingKeyNumeric          | Resource Key Field Name     |
-| KeyOrKeyNumericValue | 'abc123', 42                           | Key value for testing       |
+| KeyField             | ListingKey, ListingKeyNumeric          | Resource Key Field Name     |
+| KeyValue             | 'abc123', 42                           | Key value for testing       |
 | IntegerField         | BedroomsTotal                          | Integer field for testing   |
+| IntegerValueLow      | 0                                      | Integer value for testing   |
+| IntegerValueHigh     | 9                                      | Integer value for testing   |
+| DecimalField         | ListPrice                              | Decimal field for testing   |
+| DecimalValueLow      | 0.00                                   | Decimal value for testing   |
+| DecimalValueHigh     | 1234567.89                             | Decimal value for testing   |
 | SingleValueLookupField| PropertyType                          | Single Enumerated Field     |
 | SingleValueLookupNamespace| PropertyEnums.PropertyType        | Local namespace for EnumType|
 | SingleLookupValue    | Residential                            | Sample value for EnumType   |
@@ -48,10 +53,6 @@ In the [parameters section](https://github.com/RESOStandards/web-api-commander/b
 | MultipleLookupValue2| Stacked                                 | Sample value for EnumType   |
 | DateField           | ListingContractDate                     | Date type field name        |
 | TimestampField      | ModificationTimestamp                   | Date time type field name   |
-| StringField         | StreetName                              | String type field name      |
-| ExpandField         | ListAgent                               | `$expand` field name        |
-| GeoSpatialLatitudeField| Latitude                             | Decimal type field name     | | GeoSpatialLongitudeField| Longitude                           | Decimal Longitude field     | 
-| GeoSpatialField| Coordinates                                  | Coordinates type if relevant| | GeoSpatialValue| 23.23432 12.23434                            | Longitude Latitude          | 
 
 ## Automated Acceptance Testing
 The following sample requests are used during Web API Core 1.0.2 Certification. These were generated using a sample RESOScript and the [`--generateQueries`](https://github.com/RESOStandards/web-api-commander/tree/issue-34-web-api-core-tests#displaying-queries-for-resoscript-files) option in the RESO Commander.
