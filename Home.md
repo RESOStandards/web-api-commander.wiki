@@ -3,5 +3,5 @@
 This page contains information about how to work with the RESO Commander:
 * [Commander README](https://github.com/RESOStandards/web-api-commander/blob/master/README.md)
 * [Automated Data Dictionary Testing using the Commander with IntelliJ](https://github.com/RESOStandards/web-api-commander/wiki/Automated-Data-Dictionary-Testing-Using-the-RESO-Commander-and-IntelliJ)
-* [Automated Web API Certification](https://github.com/RESOStandards/web-api-commander/wiki/Automated-Web-API-Certification-Using-the-RESO-Commander)
+* [Automated Web API Testing Using the RESO Commander](https://github.com/RESOStandards/web-api-commander/wiki/Automated-Web-API-Testing-Using-the-RESO-Commander)
 
