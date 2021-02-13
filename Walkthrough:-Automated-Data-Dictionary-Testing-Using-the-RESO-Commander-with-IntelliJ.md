@@ -71,6 +71,8 @@ Enter the following values:
 | Use classpath of module | web-api-commander.main |
 | JRE | Default (should be 1.8, 10, or 11) |
 
+The `-DpathToRESOScript` should point to a RESOScript file containing the configuration for your server. This file contains credentials, which can be either an OAuth2 auth token or Client Credentials. [A template file exists here.](https://github.com/RESOStandards/web-api-commander/blob/master/sample-data-dictionary.1.7.0.resoscript).
+
 Once you have entered these values, press OK to save the configuration. You should be able to run the tests at this point.
 
 # Running RESO Data Dictionary 1.7 Tests
