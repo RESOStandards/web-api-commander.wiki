@@ -157,15 +157,19 @@ Using the reporting task in the previous section will create the following items
 * File: `data-dictionary-1.7.json` - Cucumber test results in JSON format
 
 The Cucumber Reports are what we're interested here. Open one of the HTML files, such as `overview-features.html`:
+
 ![Cucumber Report Directory](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/dd-cucumber-results-menu.png)
 
 Opening this file in a browser shows a report similar to the following. Each "Feature" represents a RESO Data Dictionary resource, and each "Scenario" a field:
+
 ![Cucumber Reports](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/dd-cucumber-results-1.png)
 
 You can see the individual steps that ran by selecting the down arrow on the top right corner of the page:
+
 ![Cucumber Results](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/dd-cucumber-results-2.png)
 
 There is also a Tag report, which shows Data Dictionary Resources, Property Types, and Payloads. 
+
 ![Cucumber Tag Report](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/tag-report.png)
 
 
