@@ -1,5 +1,7 @@
 # Background
-The RESO Commander uses [Cucumber BDD](https://cucumber.io/) for acceptance testing in both the Web API and Data Dictionary testing tools. IntelliJ has a plugin for running Cucumber tests which provides a testing GUI that's easy to work with and also provides debugging support. This walkthrough provides information about how to set up and run the tests.
+The RESO Commander is an automated, cross-platform testing tool written in Java that uses [Cucumber BDD](https://cucumber.io/) for Data Dictionary and Web API acceptance testing. IntelliJ has a plugin for running Cucumber tests, which provides a testing GUI that's easy to work with and also provides debugging support. 
+
+This walk-through provides information on how to configure your local environment to run the RESO Data Dictionary 1.7 tests that are used during certification, as well as how to create reports and interpret the results.
 
 # Configuration
 
@@ -7,6 +9,8 @@ The RESO Commander uses [Cucumber BDD](https://cucumber.io/) for acceptance test
 If you haven't done so already, clone the RESO Commander project to your local machine. 
 
 `$ git clone https://github.com/RESOStandards/web-api-commander.git`
+
+Alternatively, you can clone the Commander project using the IntelliJ IDE, but it requires setting up GitHub in the IDE. It's often easier to do this from the command line.
 
 ## Step 2: Download IntelliJ
 Download IntelliJ [here](https://www.jetbrains.com/idea/download/). 
@@ -16,20 +20,20 @@ You can use the (free) Community Edition to run the tests. There are versions fo
 ## Step 3: Open New Project
 When you first start IntelliJ, it will ask whether you want to create a new project, open an existing project, or check out code from a repository. 
 
-Choose "Open or Import" and select the folder that you downloaded the source code to. 
+Choose *Open or Import* and select the folder that you downloaded the source code to. 
 
 ![Screenshot: Open an Existing Project](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/open-project.png)
 
-Alternatively, you can clone the Commander project using the IntelliJ IDE, but it requires setting up GitHub in the IDE. It's often much easier just to do this from the command line, as shown in step 1. 
+You will need a Java JDK installed to run the tests. [Here are instructions](https://www.jetbrains.com/help/idea/creating-and-running-your-first-java-application.html#create-project) for how to set it up in IntelliJ. You only need to follow step 3 in the section linked to. Open JDK is recommended.
 
 ## Step 4: Install Plugins
 In order to run Cucumber tests, you'll need to install plugins. 
 
-In the IntelliJ IDE, go to File > Settings and navigate to the Plugins option, then search for "Cucumber" in the Marketplace:
+In the IntelliJ IDE, go to File > Settings and navigate to the Plugins option, then search for **Cucumber** in the Marketplace:
 
 ![Screenshot: Install Plugins](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/plugins.png)
 
-Install the "Cucumber for Java" plugin. When you do this, you will be shown the following screen asking you to install "Gherkin" as well:
+Install the **Cucumber for Java** plugin. When you do this, you will be shown the following screen asking you to install **Gherkin** as well:
 
 ![Screenshot: Install Gherkin Plugin](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/gherkin.png)
 
@@ -46,11 +50,11 @@ To create your first Data Dictionary 1.7 configuration, locate the configuration
 The screenshot above shows an existing configuration called "commander." If this is the first time you're using IntelliJ on your local machine, your options may be slightly different. 
 
 ### Edit Configurations
-Select the menu and you will see "Edit Configurations":
+Select the menu and you should see an **Edit Configurations** option:
 
 ![Screenshot: Edit Configurations](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/config-menu-2.png)
 
-Select the "Edit Configurations" option, and something similar to the following will appear:
+Select the **Edit Configurations** option, and something similar to the following will appear:
 
 ![Screenshot: Add Cucumber Config](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/create-cucumber-dd-tests.png)
 
@@ -61,7 +65,7 @@ Select the **+** option and a configuration screen similar to the following will
 
 Enter the following values:
 
-| Setting       | Value      |
+| **Setting**       | **Value**      |
 | ------------- | ---------- |
 | Main Class | io.cucumber.core.cli.Main |
 | Glue | org.reso.commander.test.stepdefs |
@@ -73,7 +77,7 @@ Enter the following values:
 | Use classpath of module | web-api-commander.main |
 | JRE | Default (should be 1.8, 10, or 11) |
 
-The `-DpathToRESOScript` should point to a RESOScript file containing the configuration for your server. This file contains credentials, which can be either an OAuth2 auth token or Client Credentials. [A template file exists here.](https://github.com/RESOStandards/web-api-commander/blob/master/sample-data-dictionary.1.7.0.resoscript).
+_**RESOScript Files:** the `-DpathToRESOScript` should point to a RESOScript file containing the configuration for your server. This file contains credentials, which can be either an OAuth2 token or Client Credentials and a server URL. [A template file exists here](https://github.com/RESOStandards/web-api-commander/blob/master/sample-data-dictionary.1.7.0.resoscript)._
 
 Once you have entered these values, press OK to save the configuration. You should be able to run the tests at this point.
 
@@ -86,9 +90,7 @@ The environment will build the necessary code and run the tests:
 
 ![Run Tests](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/run-tests.png)
 
-The testing tool will output relevant messages at each important step, or when there are error messages. 
-
-If the tests pass, the output will look similar to the following:
+The testing tool will output relevant messages at each important step, or when there are error messages. If the tests pass, the output will look similar to the following:
 
 ![Tests Passed](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/tests-pass.png)
 
@@ -102,25 +104,27 @@ The [Data Dictionary Testing Specification](https://docs.google.com/document/d/1
 * [Validate the XML response](https://docs.google.com/document/d/15DFf9kDX_mlGCJVOch2fztl8W5h-yd18N0_03Sb4HwM/edit#heading=h.evm2d6urqz93) using OASIS-published XSDs to ensure it's in the OData XML Metadata format, that it conforms to naming conventions and special character restrictions, that each resource has a key and that each resource is well-defined, and checking to see that any other declared types or local features a provider uses pass OData compliance rules.
 
 ## Additional Diagnostics
-There are additional IntelliJ tools that can be useful if OData validation fails. The OASIS XSD's are committed to the GitHub repository so that validation may be done locally.
+There are additional IntelliJ tools that can be useful if OData validation fails. The OASIS XSDs are committed to the GitHub repository so that validation may be done locally.
 
-### OASIS XSDs
+### OASIS XSD Validation
 The local XSD files from OASIS are shown in the following screenshot. They can be found in the path `src/main/resources` relative to the root of the project, and are called `edm.4.0.errata03.xsd` and `edmx.4.0.errata03.xsd`. The first time you try and open an XML Metadata file, you will be prompted to resolve the referenced schema. Point IntelliJ to these files if it doesn't find them automatically.
+
 ![OASIS XSDs](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/oasis-xsds.png)
 
 ### Viewing XML Metadata in IntelliJ with XSD Validation
 IntelliJ uses the OASIS XML Schema Definition files, and will raise issues when there are syntax errors in the XML Metadata. In the following example, a space was added in the enumeration name "Door Features" which is invalid in OData and causes an error: 
+
 ![Metadata Validation Errors](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/validate-reference-metadata.png)
 
 You will also notice that TODOs have been generated in lookups without any enumerations. If you use the RESO reference metadata for your own server and don't have these lookups defined, you should remove them as the keys are made up placeholders to conform to OData's validation rules while still providing a placeholder for the underlying field.
 
 ## RESO Compliance
-As of Data Dictionary 1.7, the primary testing rules are:
-* At least one of the supported resources in the Data Dictionary MUST be present. This means Property, Member, Office, etc.
+Here is a summary of the Data Dictionary 1.7 testing rules:
+* At least one of the supported resources in the Data Dictionary MUST be present. This means Property, Member, Office, etc. [See: RESO Data Dictionary 1.7 Wiki.](https://ddwiki.reso.org/display/DDW17)
 * For each resource, the data types of each field are checked to make sure they match what's in the Dictionary. [This is outlined in the testing specification](https://docs.google.com/document/d/15DFf9kDX_mlGCJVOch2fztl8W5h-yd18N0_03Sb4HwM/edit#heading=h.ytsgiaioc8hv), and is part of RCP-031 in the RESO Web API.
-* The synonyms of each field are checked to make sure none are present. If so, the tests will fail. 
+* For RESO standard fields, the system checks if synonyms (disallowed) are present. If so, the tests will fail.
 
-The primary goal of Data Dictionary 1.7 Certification is to provide statistics to report on and raise awareness about what was found, and to ensure OData compliance and type mappings are correct for anything that was found. This ensures interoperability and compatibility with off-the-shelf tools and libraries.
+The primary goal of Data Dictionary 1.7 Certification is to ensure OData compliance and type mappings are correct for anything that was found, which ensures interoperability and compatibility with off-the-shelf tools and libraries, and to create statistics to help drive adoption and provide information for data consumers.
 
 # Reports
 There are additional reports provided by a Gradle task that uses the Cucumber Reporting plugin. This is the same task that's [outlined in the README](https://github.com/RESOStandards/web-api-commander#generate-data-dictionary-certification-report) for RESO Data Dictionary certification.
@@ -142,12 +146,12 @@ Use the following settings:
 | Tasks | generateCertificationReport_DD_1_7 |
 | VM options | -DpathToRESOScript="/path/to/your/data-dictionary-1.7.resoscript" -Dminimal=true -Dstrict=true |
 
-the `-Dminimal=true` VM options flag removes skipped tests. This allows you to filter for only the tests that have passed or failed. Removing this flag will show skipped tests as errors, as would usually show in most QA suites. However, doing so allows you to see the ratio of passed to skipped for things like Tag reports, discussed in the next section. 
+_**Note:** the `-Dminimal=true` VM options flag removes skipped tests. This allows you to filter for only the tests that have passed or failed. Removing this flag will show skipped tests as errors, as would usually show in most QA suites. However, doing so allows you to see the ratio of passed to skipped for things like Tag reports, discussed in the next section._
 
-Now that your task has been set up, you should be able to run it to generate reports. Double click or right click and select run to start the task.
+Now that your task has been set up, you should be able to run it to generate reports. Double- or right- click and select run to start the task.
 
 ## Results
-Using the reporting task in the previous section will create the following items in a time-stamped directory relative to the project root, for example `DD1.7-results-RESODataDictionary-1.7-202102112202142`:
+Using the reporting task in the previous section will create the following items in a time-stamped directory relative to the `web-api-commander` project root, for example `DD1.7-results-RESODataDictionary-1.7-202102112202142`:
 * Directory: `cucumber-html-reports` - Contains Cucumber Reporting HTML
 * Directory: `data-dictionary-1.7.html` - Contains Raw HTML reports
 * File: `data-dictionary-1.7.json` - Cucumber test results in JSON format
@@ -164,4 +168,10 @@ You can see the individual steps that ran by selecting the down arrow on the top
 There is also a Tag report, which shows Data Dictionary Resources, Property Types, and Payloads. 
 ![Cucumber Tag Report](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/tag-report.png)
 
-In the case above, there were 264 IDX fields found in the server metadata.
+
+## Interpreting Results
+Cucumber tests use "Features" and "Scenarios," which correspond to RESO Data Dictionary resources and fields, respectively.
+
+* In the case above, 264 IDX Payload fields were found across all Data Dictionary 1.7 resources in the server metadata (highlighted in the results).
+* There were 604 fields in the Property resource, and 489 fields from the Farm property type.
+* You can click on each tag and see the items with that tag that were found in the metadata.
