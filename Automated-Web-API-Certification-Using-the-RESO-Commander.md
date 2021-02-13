@@ -11,7 +11,7 @@ For developers, [take a look at the underlying code if you would like to further
 ## Configuring the RESOScript File
 In order to perform automated testing, a valid RESOScript file is required. 
 
-A RESOScript file is an XML document that contains Client Settings, Parameters, and Requests. There are sample RESOScript files for both [Gold](https://github.com/RESOStandards/web-api-commander/blob/master/generic.gold.resoscript) and [Platinum](https://github.com/RESOStandards/web-api-commander/blob/master/generic.resoscript) Web API 1.0.2 certification. In order to use them, you need to provide a few values for your server. Eventually this step will be automated as well.
+A RESOScript file is an XML document that contains Client Settings, Parameters, and Requests. There is a Web API Core 1.0.2 template that can be used for certification. In order to use them, you need to provide a few values for your server.
 
 ### Client Settings
 
