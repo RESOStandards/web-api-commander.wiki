@@ -158,3 +158,4 @@ You can see the individual steps that ran by selecting the down arrow on the top
 There is also a Tag report, which shows Data Dictionary Resources, Property Types, and Payloads. 
 ![Cucumber Tag Report](https://drive.google.com/uc?export=view&id=1CbnfUgaXNz8nrdvwVz8bHsTvGFPqlatg)
 
+In the case above, there were 264 IDX fields found in the server metadata.
