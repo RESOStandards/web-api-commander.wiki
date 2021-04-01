@@ -22,7 +22,7 @@ When you first start IntelliJ, it will ask whether you want to create a new proj
 
 Choose *Open or Import* and select the folder that you downloaded the source code to. 
 
-![Screenshot: Open an Existing Project](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/open-project.png)
+![Screenshot: Open an Existing Project](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/open-project.png)
 
 You will need a Java JDK installed to run the tests. [Here are instructions](https://www.jetbrains.com/help/idea/creating-and-running-your-first-java-application.html#create-project) for how to set it up in IntelliJ. You only need to follow step 3 in the section linked to. Open JDK is recommended.
 
@@ -31,11 +31,11 @@ In order to run Cucumber tests, you'll need to install plugins.
 
 In the IntelliJ IDE, go to File > Settings and navigate to the Plugins option, then search for **Cucumber** in the Marketplace:
 
-![Screenshot: Install Plugins](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/plugins.png)
+![Screenshot: Install Plugins](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/plugins.png)
 
 Install the **Cucumber for Java** plugin. When you do this, you will be shown the following screen asking you to install **Gherkin** as well:
 
-![Screenshot: Install Gherkin Plugin](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/gherkin.png)
+![Screenshot: Install Gherkin Plugin](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/gherkin.png)
 
 Select Install to proceed.
 
@@ -45,23 +45,23 @@ Now that IntelliJ and Cucumber have been installed, you'll need to create a conf
 ## Creating Data Dictionary 1.7 Configuration
 To create your first Data Dictionary 1.7 configuration, locate the configuration menu in IntelliJ. This should be along the top bar in the IDE, and will look similar to the following:
 
-![Screenshot: Configuration Screen 1](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/config-menu-1.png)
+![Screenshot: Configuration Screen 1](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/config-menu-1.png)
 
 The screenshot above shows an existing configuration called "commander." If this is the first time you're using IntelliJ on your local machine, your options may be slightly different. 
 
 ### Edit Configurations
 Select the menu and you should see an **Edit Configurations** option:
 
-![Screenshot: Edit Configurations](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/config-menu-2.png)
+![Screenshot: Edit Configurations](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/config-menu-2.png)
 
 Select the **Edit Configurations** option, and something similar to the following will appear:
 
-![Screenshot: Add Cucumber Config](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/create-cucumber-dd-tests.png)
+![Screenshot: Add Cucumber Config](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/create-cucumber-dd-tests.png)
 
 ### Add Data Dictionary 1.7 Configuration
 Select the **+** option and a configuration screen similar to the following will appear: 
 
-![Screenshot: DD 1.7 Config](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/create-dd-17-config.png)
+![Screenshot: DD 1.7 Config](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/create-dd-17-config.png)
 
 Enter the following values:
 
@@ -77,22 +77,22 @@ Enter the following values:
 | Use classpath of module | web-api-commander.main |
 | JRE | Default (should be 1.8, 10, or 11) |
 
-_**RESOScript Files:** the `-DpathToRESOScript` should point to a RESOScript file containing the configuration for your server. This file contains credentials, which can be either an OAuth2 token or Client Credentials and a server URL. [A template file exists here](https://github.com/RESOStandards/web-api-commander/blob/master/sample-data-dictionary.1.7.0.resoscript)._
+_**RESOScript Files:** the `-DpathToRESOScript` should point to a RESOScript file containing the configuration for your server. This file contains credentials, which can be either an OAuth2 token or Client Credentials and a server URL. [A template file exists here](https://github.com/RESOStandards/web-api-commander/blob/main/sample-data-dictionary.1.7.0.resoscript)._
 
 Once you have entered these values, press OK to save the configuration. You should be able to run the tests at this point.
 
 # Running RESO Data Dictionary 1.7 Tests
 There should be a green "play" arrow in your IntelliJ environment, usually near the top right of the IDE window. This is how to start the tests. 
 
-![Play Arrow](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/play-button.png)
+![Play Arrow](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/play-button.png)
 
 The environment will build the necessary code and run the tests:
 
-![Run Tests](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/run-tests.png)
+![Run Tests](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/run-tests.png)
 
 The testing tool will output relevant messages at each important step, or when there are error messages. If the tests pass, the output will look similar to the following:
 
-![Tests Passed](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/tests-pass.png)
+![Tests Passed](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/tests-pass.png)
 
 You can expand each of the steps, and right click and run or debug each one individually. In Data Dictionary terminology, a Resource is a Cucumber Feature, and a Field is a Scenario. Each Scenario has many steps. 
 
@@ -109,12 +109,12 @@ There are additional IntelliJ tools that can be useful if OData validation fails
 ### OASIS XSD Validation
 The local XSD files from OASIS are shown in the following screenshot. They can be found in the path `src/main/resources` relative to the root of the project, and are called `edm.4.0.errata03.xsd` and `edmx.4.0.errata03.xsd`. The first time you try and open an XML Metadata file, you will be prompted to resolve the referenced schema. Point IntelliJ to these files if it doesn't find them automatically.
 
-![OASIS XSDs](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/oasis-xsds.png)
+![OASIS XSDs](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/oasis-xsds.png)
 
 ### Viewing XML Metadata in IntelliJ with XSD Validation
 IntelliJ uses the OASIS XML Schema Definition files, and will raise issues when there are syntax errors in the XML Metadata. In the following example, a space was added in the enumeration name "Door Features" which is invalid in OData and causes an error: 
 
-![Metadata Validation Errors](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/validate-reference-metadata.png)
+![Metadata Validation Errors](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/validate-reference-metadata.png)
 
 You will also notice that TODOs have been generated in lookups without any enumerations. If you use the RESO reference metadata for your own server and don't have these lookups defined, you should remove them as the keys are made up placeholders to conform to OData's validation rules while still providing a placeholder for the underlying field.
 
@@ -132,12 +132,12 @@ There are additional reports provided by a Gradle task that uses the Cucumber Re
 ## Configuration of Reporting Gradle Task
 IntelliJ shows Gradle tasks on the right hand side menu on many computers. Expand the `reso certification node` in the tree, and find the `generateCertificationReport_DD_1_7` task:
 
-![Gradle Settings](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/configure-gradle-1.png)
+![Gradle Settings](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/configure-gradle-1.png)
 
 
 Right-click on the `generateCertificationReport_DD_1_7` task and select Edit...
 
-![Gradle Configuration](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/configure-gradle-2.png)
+![Gradle Configuration](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/configure-gradle-2.png)
 
 Use the following settings:
 | Setting       | Value      |
@@ -158,19 +158,19 @@ Using the reporting task in the previous section will create the following items
 
 The Cucumber Reports are what we're interested here. Open one of the HTML files, such as `overview-features.html`:
 
-![Cucumber Report Directory](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/dd-cucumber-results-menu.png)
+![Cucumber Report Directory](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/dd-cucumber-results-menu.png)
 
 Opening this file in a browser shows a report similar to the following. Each "Feature" represents a RESO Data Dictionary resource, and each "Scenario" a field:
 
-![Cucumber Reports](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/dd-cucumber-results-1.png)
+![Cucumber Reports](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/dd-cucumber-results-1.png)
 
 You can see the individual steps that ran by selecting the down arrow on the top right corner of the page:
 
-![Cucumber Results](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/dd-cucumber-results-2.png)
+![Cucumber Results](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/dd-cucumber-results-2.png)
 
 There is also a Tag report, which shows Data Dictionary Resources, Property Types, and Payloads. 
 
-![Cucumber Tag Report](https://github.com/RESOStandards/web-api-commander/blob/master/.github/help-images/Cucumber-DD-Walkthrough/tag-report.png)
+![Cucumber Tag Report](https://github.com/RESOStandards/web-api-commander/blob/main/.github/help-images/Cucumber-DD-Walkthrough/tag-report.png)
 
 
 ## Interpreting Results
