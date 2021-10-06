@@ -7,7 +7,7 @@ The [RESO Commander](https://github.com/RESOStandards/web-api-commander) provide
 ## Configuring the RESOScript File
 In order to perform automated testing, an XML-based configuration file is required which contains parameters specific to the server being tested. This is known as a RESOScript. 
 
-A RESOScript contains Client Settings, Parameters, and Requests. 
+A RESOScript contains [Client Settings](#client-settings), [Parameters](#parameters), and [Requests](#requests). 
 
 There is a [Web API Core template](https://github.com/RESOStandards/web-api-commander/blob/main/sample-web-api-server.core.1.0.2.resoscript) that can be used for certification. Anything in this document marked as `REQUIRED` should be filled out prior to starting automated testing.
 
@@ -36,7 +36,7 @@ You don't have to fill in all of the parameters. For instance, in the [Sample Fi
 
 | Parameter            | Sample Value(s)                        | Description                 |
 |:---------------------|:---------------------------------------|:----------------------------|
-| EndpointResource     | Property, Member, Office, Member, InternetTracking| DD 1.7 Resource             |
+| EndpointResource     | Property, Member, Office, Member, InternetTracking| DD 1.7 Resource  |
 | EndpointDataSystem   | https://api.server.com/OData/DataSystem| OAuth2 Auth Type            |
 | KeyField             | ListingKey, ListingKeyNumeric          | Resource Key Field Name     |
 | KeyValue             | 'abc123'                               | Key value for testing       |
@@ -65,5 +65,8 @@ Once the RESOScript file is configured, you may run the automated testing tool, 
 Make sure that you have [configured your local environment](https://github.com/RESOStandards/web-api-commander/blob/main/doc/Certification.md#java-and-the-jdk) before you begin testing. You may also use [Docker](https://github.com/RESOStandards/web-api-commander/blob/main/doc/Docker.md#automated-web-api-testing) if you prefer.
 
 ## Web API Core Requirements
-The RESO Web API Core Certification requirements may be found [here](https://github.com/RESOStandards/reso-transport-specifications/blob/rcp-037-web-api-core-endorsement-2.0.0-major/WEB-API-CORE.md#section-3-certification).
+The RESO Web API Core Specification may be found [here](https://github.com/RESOStandards/reso-transport-specifications/blob/rcp-037-web-api-core-endorsement-2.0.0-major/WEB-API-CORE.md).
 
+Within this document, there is a [section on Certification](https://github.com/RESOStandards/reso-transport-specifications/blob/rcp-037-web-api-core-endorsement-2.0.0-major/WEB-API-CORE.md#section-3-certification) which shows each of the queries used for Web API Core certification.
+
+Please contact [RESO Development](mailto:dev@reso.org) if you have any questions.
