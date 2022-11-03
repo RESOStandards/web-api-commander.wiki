@@ -37,8 +37,7 @@ You don't have to fill in all of the parameters. For instance, in the [Sample Fi
 | Parameter            | Sample Value(s)                        | Description                 |
 |:---------------------|:---------------------------------------|:----------------------------|
 | EndpointResource     | Property, Member, Office, Member, InternetTracking| DD 1.7 Resource  |
-| EndpointDataSystem   | https://api.server.com/OData/DataSystem| OAuth2 Auth Type            |
-| KeyField             | ListingKey, ListingKeyNumeric          | Resource Key Field Name     |
+| KeyField             | ListingKey                             | Resource Key Field Name     |
 | KeyValue             | 'abc123'                               | Key value for testing       |
 | IntegerField         | BedroomsTotal                          | Integer field for testing   |
 | IntegerValueLow      | 0                                      | Integer value for testing   |
