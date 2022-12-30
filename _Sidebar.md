@@ -1,4 +1,4 @@
-![Real Estate Standards Organization (RESO)](https://2xx2gy2ovf3r21jclkjio3x8-wpengine.netdna-ssl.com/wp-content/uploads/2020/06/reso-logo-black-smaller-e1591131188944.png)
+![Real Estate Standards Organization (RESO)](https://reso.wpenginepowered.com/wp-content/uploads/2020/06/RESO-Logo-Fullname_Horizontal_Black.jpg)
 
 [**RESO Transport Specifications**](https://github.com/RESOStandards/reso-transport-specifications)
 
