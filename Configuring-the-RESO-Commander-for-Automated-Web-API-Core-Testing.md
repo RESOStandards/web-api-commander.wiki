@@ -9,9 +9,9 @@ In order to perform automated testing, an XML-based configuration file is requir
 
 A RESOScript contains [Client Settings](#client-settings), [Parameters](#parameters), and [Requests](#requests). 
 
-There is a [Web API Core template](https://github.com/RESOStandards/web-api-commander/blob/main/sample-web-api-server.core.1.0.2.resoscript) that can be used for certification. Anything in this document marked as `REQUIRED` should be filled out prior to starting automated testing.
+There is a [Web API Core template](https://github.com/RESOStandards/web-api-commander/blob/main/sample-web-api-server.core.2.0.0.resoscript) that can be used for certification. Anything in this document marked as `REQUIRED` should be filled out prior to starting automated testing.
 
-There is [also a sample configuration file](https://github.com/RESOStandards/web-api-commander/blob/main/src/test/resources/mock.web-api-server.core.1.0.2.resoscript) used for internal testing with some values provided that might also be helpful.
+There is [also a sample configuration file](https://github.com/RESOStandards/web-api-commander/blob/main/src/test/resources/mock.web-api-server.core.2.0.0.resoscript) used for internal testing with some values provided that might also be helpful.
 
 ### Client Settings
 
